@@ -1,0 +1,77 @@
+.planning-container {
+  display: flex;
+  gap: 10px;
+}
+
+.planning-page{
+  background-color: #d4edda;
+
+}
+
+.planning-day {
+  flex: 1;
+  min-height: 400px;
+  padding: 15px;
+  border-radius: 12px;
+  background-color: #f5f5f5;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.planning-title {
+  margin-bottom: 20px;
+}
+
+.planning-day {
+  flex: 1;
+
+  min-height: 400px;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  background-color: #f5f5f5;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+  margin-bottom: 20px;
+}
+
+.planning-day h2 {
+  margin-bottom: 15px;
+
+  text-align: center;
+
+  border-bottom: 1px solid #ddd;
+
+  padding-bottom: 10px;
+}
+
+.planning-task {
+  padding: 8px;
+  margin-bottom: 8px;
+
+  border-radius: 8px;
+
+  background-color: white;
+
+  overflow-wrap: break-word;
+}
+
+.current-day {
+  background-color: #fff3b0;
+}
+
+
+/*responsive*/
+@media (max-width: 768px) {
+
+  .planning-container {
+    flex-direction: column;
+  }
+
+  .planning-day {
+    min-height: auto;
+  }
+
+}

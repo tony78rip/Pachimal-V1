@@ -1,0 +1,11 @@
+footer{
+    margin-top: 5px;
+    background-color:rgb(50, 50, 255);
+    box-shadow: 0 0 40px rgba(12, 159, 250, 0.5); /*blur effect*/
+}
+
+.copyright{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}

@@ -1,0 +1,167 @@
+.dashboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  background-color: #f8fbfd;
+
+  padding: 20px;
+}
+
+.planning-preview {
+  flex: 1;
+
+  min-width: 300px;
+
+  padding: 20px;
+
+  background-color: #d4edda;
+
+  border-radius: 12px;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.today{
+  padding: 10px;
+
+  margin-top: 10px;
+
+  background-color: white;
+
+  border-radius: 8px;
+
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+
+  transition: 0.2s;
+}
+
+.today:hover{
+  transform: translateY(-2px);
+}
+
+
+.tomorow{
+  padding: 10px;
+
+  margin-top: 10px;
+
+  background-color: white;
+
+  border-radius: 8px;
+
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+
+  transition: 0.2s;
+}
+
+.tomorow:hover{
+  transform: translateY(-2px);
+}
+
+.atomorow{
+  padding: 10px;
+
+  margin-top: 10px;
+
+  background-color: white;
+
+  border-radius: 8px;
+
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+
+  transition: 0.2s;
+}
+
+.atomorow:hover{
+  transform: translateY(-2px);
+}
+
+.task-preview {
+  flex: 1;
+
+  min-width: 300px;
+
+  padding: 20px;
+
+  background-color: #fff07d;
+
+  border-radius: 12px;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.tasks {
+  padding: 10px;
+
+  margin-top: 10px;
+
+  background-color: white;
+
+  border-radius: 8px;
+
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+
+  transition: 0.2s;
+}
+
+.tasks:hover {
+  transform: translateY(-2px);
+}
+
+.task-preview a,
+.planning-preview a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.folders-preview {
+    flex-basis: 100%;
+
+    background-color: #dbeafe;
+
+    border-radius: 12px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+.folders-carousel {
+  display: flex;
+  gap: 15px;
+
+  overflow-x: auto;
+  overflow-y: hidden
+}
+
+.folder-card-preview {
+  min-width: 200px;
+
+  padding: 15px;
+
+  background: rgb(255, 242, 124);
+
+  border-radius: 8px;
+  
+  margin-bottom: 20px;
+}
+
+.folders-preview {
+  width: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .planning-preview,
+  .task-preview,
+  .folders-preview {
+    width: 100%;
+    min-width: unset;
+  }
+
+}
